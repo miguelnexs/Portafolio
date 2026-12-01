@@ -1,0 +1,8 @@
+# Robots.txt - Asenting
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /.env
+
+Sitemap: https://asenting.com/sitemap.xml

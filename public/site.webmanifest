@@ -1,0 +1,24 @@
+{
+  "name": "Asenting | Desarrollo de Software, Web & Cloud",
+  "short_name": "Asenting",
+  "description": "Desarrollo de software a medida, aplicaciones web interactivas, tiendas virtuales, arquitectura cloud y SEO técnico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#8B5CF6",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/asenting-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
